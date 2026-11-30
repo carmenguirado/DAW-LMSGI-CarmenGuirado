@@ -1,0 +1,96 @@
+
+/* Configuració general de la pàgina */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Capçalera */
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Menú de navegació */
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #27ae60;
+}
+
+/* Contingut principal */
+main {
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+}
+
+/* Títols */
+h2 {
+    color: #2c3e50;
+}
+
+/* Taula de béns culturals */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    font-weight: bold;
+    padding: 10px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+}
+
+/* Imatges */
+figure {
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Vídeo */
+video {
+    max-width: 100%;
+}
+
+/* Peu de pàgina */
+footer {
+    background-color: #2c3e50;
+    color: lightgrey;
+    text-align: center;
+    padding: 15px;
+}
