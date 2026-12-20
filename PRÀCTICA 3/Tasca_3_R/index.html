@@ -1,0 +1,110 @@
+
+<!doctype html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pràctica JavaScript</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+    <header>
+        <h1 id="titol-principal">Benvingut/da</h1>
+        <h2 id="subtitol">Títol per canviar</h2>
+    </header>
+
+    <main>
+
+        <!-- Secció llista -->
+        <section id="ex-llista">
+            <h3>Llista dinàmica</h3>
+            <ul id="llista-dom">
+                <li>Element inicial 1</li>
+                <li>Element inicial 2</li>
+            </ul>
+            
+            <!-- Exercici 2.2 - Afegir i buidar elements de la llista -->
+            <div class="accions">
+                <button id="btn-afegir">Afegeix element</button>
+                <button id="btn-buidar">Buida llista</button>
+            </div>
+        </section>
+
+        <!-- Secció taula -->
+        <section id="ex-taula">
+            <h3>Taula dinàmica</h3>
+            <table id="taula-dades">
+                <thead>
+                    <tr>
+                        <th>Descripció</th>
+                        <th>Valor</th>
+                        <th>Data</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Inicial</td>
+                        <td>7</td>
+                        <td>01/01/2025</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Exercici 2.3 - Afegir una nova fila a la taula -->
+            <div class="accions">
+                <button id="btn-fila">Nova fila</button>
+            </div>
+        </section>
+
+        <!-- Secció mode nit -->
+        <section id="ex-mode">
+            <h3>Mode nit</h3>
+
+            <!-- Exercici 2.4 - Activar i desactivar el mode nit -->
+            <div class="accions">
+                <button id="btn-mode">Mode nit</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Nom Cognom</p>
+    </footer>
+
+   <!-- Exercici 3.1 - Formulari i validació en JavaScript -->
+<form id="form-registre" novalidate>
+
+    <input type="text" id="nomUsuari" placeholder="Nom d'usuari*" />
+    <span class="error" id="error-nomUsuari"></span>
+
+    <input type="email" id="emailUsuari" placeholder="Correu electrònic*" />
+    <span class="error" id="error-emailUsuari"></span>
+
+    <input type="password" id="pw1" placeholder="Contrasenya*" />
+    <span class="error" id="error-pw1"></span>
+
+    <input type="password" id="pw2" placeholder="Repeteix contrasenya*" />
+    <span class="error" id="error-pw2"></span>
+
+    <input type="text" id="codiPostal" placeholder="Codi Postal*" />
+    <span class="error" id="error-codiPostal"></span>
+
+    <select id="idioma">
+        <option value="">-- Selecciona idioma* --</option>
+        <option>Català</option>
+        <option>Castellà</option>
+        <option>Anglès</option>
+        <option>Francès</option>
+    </select>
+    <span class="error" id="error-idioma"></span>
+
+    <button type="submit" id="btn-registre" disabled>Registrar</button>
+
+</form>
+
+<div id="resultat"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
