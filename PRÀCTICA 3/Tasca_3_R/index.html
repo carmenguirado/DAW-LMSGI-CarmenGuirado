@@ -105,6 +105,79 @@
 </form>
 
 <div id="resultat"></div>
+
+<script>
+    // Exercici 1.1 - Comprovació de números parells
+
+var numero = prompt("Introdueix un número sencer:");
+
+if (numero == null || numero.length == 0 || isNaN(numero) || numero % 1 != 0) {
+    alert("Entrada no vàlida");
+} else {
+    if (numero % 2 == 0) {
+        alert("Número parell");
+    } else {
+        alert("Número senar");
+    }
+}
+
+// Exercici 1.2 - Càlcul del preu amb descompte
+
+var preuOriginal = prompt("Introdueix el preu original:");
+var descompte = prompt("Introdueix el percentatge de descompte:");
+
+if (preuOriginal == null || preuOriginal.length == 0 || isNaN(preuOriginal) || preuOriginal <= 0 ||
+    descompte == null || descompte.length == 0 || isNaN(descompte) || descompte < 0 || descompte > 100) {
+    alert("Valor no vàlid");
+} else {
+    var preuFinal = preuOriginal - (preuOriginal * descompte / 100);
+    alert("Preu final: " + preuFinal.toFixed(2) + " €");
+}
+
+// Exercici 1.3 - Ordenar tres paraules alfabèticament
+
+var paraula1 = prompt("Introdueix la primera paraula:");
+var paraula2 = prompt("Introdueix la segona paraula:");
+var paraula3 = prompt("Introdueix la tercera paraula:");
+
+var paraules = [paraula1, paraula2, paraula3];
+
+paraules.sort();
+
+alert("Paraules ordenades: " + paraules);
+
+// Exercici 1.4 - Estacions de l'any
+
+var mes = prompt("Introdueix un número de mes (1-12):");
+
+if (mes == null || mes.length == 0 || isNaN(mes) || mes % 1 != 0 || mes < 1 || mes > 12) {
+    alert("Mes no vàlid");
+} else if (mes == 12 || mes == 1 || mes == 2) {
+    alert("Hivern");
+} else if (mes == 3 || mes == 4 || mes == 5) {
+    alert("Primavera");
+} else if (mes == 6 || mes == 7 || mes == 8) {
+    alert("Estiu");
+} else {
+    alert("Tardor");
+}
+
+// Exercici 1.5 - Salutació segons l'hora
+
+var horaActual = new Date();
+var hora = horaActual.getHours();
+
+if (hora < 9) {
+    console.log("Molt bon dia");
+} else if (hora < 14) {
+    console.log("Bon dia");
+} else if (hora < 21) {
+    console.log("Bona tarda");
+} else {
+    console.log("Bona nit");
+}
+</script>
 <script src="js/script.js"></script>
 </body>
 </html>
+
